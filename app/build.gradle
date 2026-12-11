@@ -1,0 +1,4 @@
+plugins { id 'com.android.application' }
+android { namespace 'org.example.passtest'; compileSdk 35
+ defaultConfig { applicationId 'org.example.passtest'; minSdk 29; targetSdk 34; versionCode 1; versionName '1.0' }
+}
